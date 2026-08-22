@@ -1,0 +1,1 @@
+export const authService = { login: async (email: string) => ({ email, role: email.includes('admin') || email.includes('hr') ? 'admin' as const : 'employee' as const }), register: async (payload: unknown) => payload }
